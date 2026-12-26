@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Compound lift guides</title>
+    <meta name="description" content="Eleven lifts in 3D. Turn the figure, light up a muscle, and see the common mistakes." />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#16181B" />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Compound</p>
+        <h1 id="name">Lift guides</h1>
+      </header>
+      <nav id="lifts" class="chips" aria-label="Lift"></nav>
+      <div id="stage-box">
+        <canvas id="stage" aria-label="3D exercise. Drag to turn, pinch to zoom."></canvas>
+        <p id="status" role="status"></p>
+      </div>
+      <p class="hint">Drag to turn. Pinch to zoom. Tap a muscle.</p>
+      <section>
+        <h2>Muscles</h2>
+        <div id="muscles" class="chips" role="group" aria-label="Working muscles"></div>
+      </section>
+      <section>
+        <h2>Common mistakes</h2>
+        <div id="mistakes" class="chips" role="group" aria-label="Common mistakes"></div>
+        <div id="forms" class="chips" role="group" aria-label="Which form to show" hidden>
+          <button data-form="wrong">The mistake</button>
+          <button data-form="right">Done right</button>
+        </div>
+      </section>
+      <footer>
+        <p>
+          A preview of the form guides in Compound. The movements are computer-made illustrations, not
+          recordings of a person, and are not coaching or medical advice.
+        </p>
+        <p>
+          3D player and exercises from
+          <a href="https://github.com/cihataykas/talktofit-3d-exercises">talktofit-3d-exercises</a> (MIT License). Bench models
+          from <a href="https://github.com/devteamdrew/gym3d">gym3d</a> (MIT License).
+        </p>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
